@@ -22,6 +22,7 @@ Runnable examples and reproductions for [Omq Khafi](https://github.com/omqkhafi)
 | [brin-index](okmodel/brin-index) | When to use a BRIN index instead of a btree on append-only time-series tables in Postgres |
 | [bulk-load-copy](okmodel/bulk-load-copy) | Bulk-load data into Postgres quickly and safely with `COPY`, chunked inserts, and staging tables |
 | [check-vs-domain](okmodel/check-vs-domain) | When to use a `CHECK` constraint vs a Postgres `DOMAIN` to enforce column rules |
+| [column-type-change](okmodel/column-type-change) | Change a Postgres column type without a long table rewrite using expand-and-contract |
 
 ## Running an example
 
