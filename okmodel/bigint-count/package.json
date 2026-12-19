@@ -1,0 +1,15 @@
+{
+  "name": "bigint-count",
+  "private": true,
+  "type": "module",
+  "engines": { "bun": ">=1.4.4" },
+  "scripts": {
+    "start": "./run.sh"
+  },
+  "dependencies": {
+    "hono": "4.13.23",
+    "okmodel": "0.12.2",
+    "pg": "8.23.1",
+    "postgres": "4.2.0"
+  }
+}
