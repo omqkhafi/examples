@@ -15,6 +15,7 @@ Runnable examples and reproductions for [Omq Khafi](https://github.com/omqkhafi)
 | [`okmodel/advisory-lock`](./okmodel/advisory-lock) | When to use a Postgres advisory lock (and why session locks break behind a connection pool) |
 | [`okmodel/alter-table-lock`](./okmodel/alter-table-lock) | Why ALTER TABLE hangs and blocks every query (lock queue, `lock_timeout`, retries) |
 | [`okmodel/array-tags-gin`](./okmodel/array-tags-gin) | Find rows matching any/all tags with Postgres arrays and GIN indexes (`&&`, `@>`, `<@`) |
+| [atomic-json-counter](okmodel/atomic-json-counter) | Update a JSON key, array, or counter in Postgres without losing concurrent updates |
 
 ## Running an example
 
