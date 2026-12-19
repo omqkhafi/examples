@@ -19,6 +19,7 @@ Runnable examples and reproductions for [Omq Khafi](https://github.com/omqkhafi)
 | [audit-log](okmodel/audit-log) | Keep an audit log of row changes in Postgres using triggers and session settings |
 | [bigint-count](okmodel/bigint-count) | Why `count(*)` returns a string from Postgres and how to handle `bigint` and `BigInt` in JSON |
 | [blocking-session](okmodel/blocking-session) | Find which Postgres session is blocking your query, inspect `pg_locks`, and cancel vs terminate safely |
+| [brin-index](okmodel/brin-index) | When to use a BRIN index instead of a btree on append-only time-series tables in Postgres |
 
 ## Running an example
 
