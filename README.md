@@ -12,6 +12,9 @@ Runnable examples and reproductions for [Omq Khafi](https://github.com/omqkhafi)
 | --- | --- |
 | [`okmodel/add-foreign-key-without-locking`](./okmodel/add-foreign-key-without-locking) | Add a foreign key to a large Postgres table without blocking writes (`NOT VALID` + `VALIDATE CONSTRAINT`) |
 | [`okmodel/add-not-null-column`](./okmodel/add-not-null-column) | Add a NOT NULL column to a Postgres table with existing rows |
+| [`okmodel/advisory-lock`](./okmodel/advisory-lock) | When to use a Postgres advisory lock (and why session locks break behind a connection pool) |
+| [`okmodel/alter-table-lock`](./okmodel/alter-table-lock) | Why ALTER TABLE hangs and blocks every query (lock queue, `lock_timeout`, retries) |
+| [`okmodel/array-tags-gin`](./okmodel/array-tags-gin) | Find rows matching any/all tags with Postgres arrays and GIN indexes (`&&`, `@>`, `<@`) |
 
 ## Running an example
 
