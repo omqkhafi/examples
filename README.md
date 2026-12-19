@@ -11,6 +11,7 @@ Runnable examples and reproductions for [Omq Khafi](https://github.com/omqkhafi)
 | Example | Topic |
 | --- | --- |
 | [`okmodel/add-foreign-key-without-locking`](./okmodel/add-foreign-key-without-locking) | Add a foreign key to a large Postgres table without blocking writes (`NOT VALID` + `VALIDATE CONSTRAINT`) |
+| [`okmodel/add-not-null-column`](./okmodel/add-not-null-column) | Add a NOT NULL column to a Postgres table with existing rows |
 
 ## Running an example
 
