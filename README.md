@@ -20,6 +20,7 @@ Runnable examples and reproductions for [Omq Khafi](https://github.com/omqkhafi)
 | [bigint-count](okmodel/bigint-count) | Why `count(*)` returns a string from Postgres and how to handle `bigint` and `BigInt` in JSON |
 | [blocking-session](okmodel/blocking-session) | Find which Postgres session is blocking your query, inspect `pg_locks`, and cancel vs terminate safely |
 | [brin-index](okmodel/brin-index) | When to use a BRIN index instead of a btree on append-only time-series tables in Postgres |
+| [bulk-load-copy](okmodel/bulk-load-copy) | Bulk-load data into Postgres quickly and safely with `COPY`, chunked inserts, and staging tables |
 
 ## Running an example
 
